@@ -4,3 +4,5 @@ _legacy_old/
 node_modules/
 .vercel/
 .env*
+
+hh-resume.md
